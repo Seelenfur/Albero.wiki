@@ -1,4 +1,3 @@
-*** Lista de Ciudades ***
-** C
-iudad 1 **
-** Ciudad 2 **
+***Lista de Ciudades***
+**Ciudad 1**
+**Ciudad 2**
