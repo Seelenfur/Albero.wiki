@@ -38,6 +38,7 @@
     * Desavío
   * [2do Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Casa de la Cultura
+  * Casino
 ## Plaza tauros (*Pueblo*)
   * Curar
   * Comprar
@@ -50,6 +51,7 @@
   * [3er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Polideportivo
   * San Mateo
+  * Pollos
   * Abesami
 ## Nueva Albero (*Ciudad*)
   * Curar
@@ -69,6 +71,7 @@
     * Ambulatorio
   * Comprar
     * Desavío
+  *  Casino
 ## Paraíso (*Pueblo*)
   * Curar
     * Farmacia
@@ -83,6 +86,7 @@
   * [6to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Casa Rival
   * Autobús Erosky
+  * Casino
 ## Mina (*Pueblo*)
   * Curar
     * Centro privado
@@ -91,6 +95,7 @@
   * [7mo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Gutierrez de Alba
   * Ayuntamiento
+  * Molino subterráneo
 ## Castillo (Alto Mando!!)
   * Curar
     * NPC
