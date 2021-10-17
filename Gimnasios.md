@@ -1,6 +1,5 @@
 ## Gimnasio Santa Lugia
    * Tipo
-
    * Lider
    * Equipo
    * Revancha
