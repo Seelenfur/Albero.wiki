@@ -22,21 +22,21 @@
     * Farmacia
   * Comprar
     * Desavío
-  * [8vo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios) 
+  * [8vo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-las-beatas) 
   * Duro Galván
 ## Santa Lugia (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
-  * [1er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [1er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-santa-lugia)
   * Campo de Futbol CD Albero
 ## Centro (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
-  * [2do Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [2do Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-centro)
   * Casa de la Cultura
   * Casino
 ## Plaza tauros (*Pueblo*)
@@ -48,7 +48,7 @@
     * Farmacia
   * Comprar
     * Desavío??
-  * [3er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [3er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-pablo-vi)
   * Polideportivo
   * San Mateo
   * Pollos
@@ -58,14 +58,14 @@
     * Farmacia
   * Comprar
     * Desavío
-  * [4to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [4to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-nueva-albero)
   * Sede Grupo Rancio
 ## Rabesa (*Ciudad*)
   * Curar
     * Ambulatorio
   * Comprar
     * Desavío
-  * [5to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [5to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-rabesa)
 ## Monroy (*Pueblo*)
   * Curar
     * Ambulatorio
@@ -83,7 +83,7 @@
     * Farmacia
   * Comprar
     * Desavío
-  * [6to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [6to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-silos)
   * Casa Rival
   * Autobús Erosky
   * Casino
@@ -92,7 +92,7 @@
     * Centro privado
   * Comprar
     * Desavío
-  * [7mo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
+  * [7mo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios#gimnasio-la-mina)
   * Gutierrez de Alba
   * Ayuntamiento
   * Molino subterráneo
