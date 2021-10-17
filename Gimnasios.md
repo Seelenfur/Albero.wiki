@@ -1,5 +1,6 @@
 ## Gimnasio Santa Lugia
    * Tipo
+
    * Lider
    * Equipo
    * Revancha
@@ -10,17 +11,21 @@
    * Revancha
 ## Gimnasio Rabesa
    * Tipo
+     * Siniestro
    * Lider
    * Equipo
    * Revancha
 ## Gimnasio Nueva Albero
    * Tipo
+     * Volador
    * Lider
    * Equipo
    * Revancha
 ## Gimnasio Pablo VI
    * Tipo
+     * Lucha
    * Lider
+     * Milu
    * Equipo
    * Revancha
 ## Gimnasio Silos
@@ -30,6 +35,7 @@
    * Revancha
 ## Gimnasio La Mina
    * Tipo
+     *Agua
    * Lider
    * Equipo
    * Revancha
