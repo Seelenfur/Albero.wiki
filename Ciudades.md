@@ -13,7 +13,7 @@
 * [**Mina**](https://github.com/Seelenfur/Albero/wiki/Ciudades#mina) P
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
 
-## Campo Alegre (pueblo)
+## Campo Alegre ###(*pueblo*)
 
 ## Las Beatas (pueblo)
 
