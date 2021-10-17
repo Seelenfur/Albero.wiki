@@ -21,16 +21,19 @@
     * Farmacia
   * Comprar
     * Desavío
+  * 8vo Gimnasio 
 ## Santa Lugia (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
+  * 1er Gimnasio
 ## Centro (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
+  * 2do Gimnasio
 ## Plaza tauros (*Pueblo*)
   * Curar
   * Comprar
@@ -40,16 +43,19 @@
     * Farmacia
   * Comprar
     * Desavío??
+  * 3er Gimnasio
 ## Nueva Albero (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
+  * 4to Gimnasio
 ## Rabesa (*Ciudad*)
   * Curar
     * Ambulatorio
   * Comprar
     * Desavío
+  * 5to Gimnasio
 ## Monroy (*Pueblo*)
   * Curar
     * Ambulatorio
@@ -65,11 +71,13 @@
     * Farmacia
   * Comprar
     * Desavío
+  * 6to Gimnasio
 ## Mina (*Pueblo*)
   * Curar
     * Centro privado
   * Comprar
     * Desavío
+  * 7mo Gimnasio
 ## Castillo (Alto Mando!!)
   * Curar
     * NPC
