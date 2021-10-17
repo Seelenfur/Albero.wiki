@@ -3,12 +3,12 @@
 * [**Las Beatas**]()
 * [**Santa Lugia**]() C
 * [**Centro**]() C
-* [**Plaza tauros**]()
+* [**Plaza tauros**]() P
 * [**Pablo VI**]()
 * [**Nueva Alcalá**]()
-* [**Rabesa**]()
+* [**Rabesa**]() 
 * [**Monroy**]()
-* [**Paraiso**]()
+* [**Paraiso**]() P
 * [**Silos**]()
 * [**Mina**]()
 * [**Castillo**]()
