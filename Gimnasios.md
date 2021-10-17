@@ -31,7 +31,7 @@
    * Revancha
 ## Gimnasio Silos
    * Tipo
-     * Dragon
+     * Fantasma
    * Lider
    * Equipo
    * Revancha
