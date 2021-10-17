@@ -14,7 +14,7 @@
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
 
 ## Campo Alegre (*Pueblo*)
-  1 Curar
+  * Curar
      -Laboratorio del profesor
 ## Las Beatas (*Pueblo*)
   1 Curar
