@@ -1,10 +1,12 @@
 ## Gimnasio Santa Lugia
    * Tipo
+     * Planta
    * Lider
    * Equipo
    * Revancha
 ## Gimnasio Centro
    * Tipo
+     * Hada
    * Lider
    * Equipo
    * Revancha
@@ -29,6 +31,7 @@
    * Revancha
 ## Gimnasio Silos
    * Tipo
+     * Dragon
    * Lider
    * Equipo
    * Revancha
@@ -40,6 +43,7 @@
    * Revancha
 ## Gimnasio Las Beatas
    * Tipo
+     * Roca
    * Lider
    * Equipo
    * Revancha
