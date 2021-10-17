@@ -6,10 +6,10 @@
 * [**Plaza tauros**]() P
 * [**Pablo VI**]()
 * [**Nueva Alcalá**]()
-* [**Rabesa**]() 
+* [**Rabesa**]() C
 * [**Monroy**]()
 * [**Paraiso**]() P
-* [**Silos**]()
+* [**Silos**]() C
 * [**Mina**]()
 * [**Castillo**]() ALTO MANDO
 
