@@ -13,28 +13,28 @@
 * [**Mina**](https://github.com/Seelenfur/Albero/wiki/Ciudades#mina) P
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
 
-## Campo Alegre
+## Campo Alegre (pueblo)
 
-## Las Beatas
+## Las Beatas (pueblo)
 
-## Santa Lugia
+## Santa Lugia (ciudad)
 
-## Centro
+## Centro (ciudad)
 
-## Plaza tauros
+## Plaza tauros (pueblo)
 
-## Pablo VI
+## Pablo VI (ciudad)
 
-## Nueva Albero
+## Nueva Albero (ciudad)
 
-## Rabesa
+## Rabesa (ciudad)
 
-## Monroy
+## Monroy (pueblo)
 
-## Paraíso
+## Paraíso (pueblo)
 
-## Silos
+## Silos (ciudad)
 
-## Mina
+## Mina (pueblo)
 
-## Castillo
+## Castillo (Alto Mando!!)
