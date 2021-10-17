@@ -10,10 +10,11 @@
    * Lider
    * Equipo
    * Revancha
-## Gimnasio Rabesa
+## Gimnasio Pablo VI
    * Tipo
-     * Siniestro
+     * Lucha
    * Lider
+     * Milu
    * Equipo
    * Revancha
 ## Gimnasio Nueva Albero
@@ -22,11 +23,10 @@
    * Lider
    * Equipo
    * Revancha
-## Gimnasio Pablo VI
+## Gimnasio Rabesa
    * Tipo
-     * Lucha
+     * Siniestro
    * Lider
-     * Milu
    * Equipo
    * Revancha
 ## Gimnasio Silos
