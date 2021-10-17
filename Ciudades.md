@@ -1,6 +1,6 @@
 # Lista de Ciudades
  
-### Campo Alegre
+### [Campo Alegre]()
  
 ### Las Beatas
 
@@ -26,4 +26,4 @@
 
 ### Castillo
 
-## (Campo Alegre)[https://github.com/Seelenfur/Albero/wiki/Ciudades#campo-alegre]
+## Campo Alegre
