@@ -8,7 +8,7 @@
 * [**Nueva Albero**](https://github.com/Seelenfur/Albero/wiki/Ciudades#nueva-albero) C
 * [**Rabesa**](https://github.com/Seelenfur/Albero/wiki/Ciudades#rabesa) C
 * [**Monroy**](https://github.com/Seelenfur/Albero/wiki/Ciudades#monroy) P
-* [**Paraiso**](https://github.com/Seelenfur/Albero/wiki/Ciudades#paraiso) P
+* [**Paraiso**](https://github.com/Seelenfur/Albero/wiki/Ciudades#para%C3%ADso) P
 * [**Silos**](https://github.com/Seelenfur/Albero/wiki/Ciudades#silos) C
 * [**Mina**](https://github.com/Seelenfur/Albero/wiki/Ciudades#mina) P
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
