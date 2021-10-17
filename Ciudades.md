@@ -5,7 +5,7 @@
 * [**Centro**]() C
 * [**Plaza tauros**]() P
 * [**Pablo VI**]() C
-* [**Nueva Alcalá**]() C
+* [**Nueva Albero**]() C
 * [**Rabesa**]() C
 * [**Monroy**]() P
 * [**Paraiso**]() P
@@ -22,3 +22,19 @@
 ## Centro
 
 ## Plaza tauros
+
+## Pablo VI
+
+## Nueva Albero
+
+## Rabesa
+
+## Monroy
+
+## Paraíso
+
+## Silos
+
+## Mina
+
+## Castillo
