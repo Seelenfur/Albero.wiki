@@ -34,7 +34,7 @@
    * Revancha
 ## Gimnasio La Mina
    * Tipo
-     *Agua
+     * Agua
    * Lider
    * Equipo
    * Revancha
