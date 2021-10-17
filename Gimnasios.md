@@ -1,12 +1,12 @@
 ## Gimnasio Santa Lugia
    * Tipo
-     * Planta
+     * Hada
    * Lider
    * Equipo
    * Revancha
 ## Gimnasio Centro
    * Tipo
-     * Hada
+     * Planta
    * Lider
    * Equipo
    * Revancha
