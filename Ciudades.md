@@ -14,64 +14,64 @@
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
 
 ## Campo Alegre (*Pueblo*)
-  *Curar
+  1 Curar
      -Laboratorio del profesor
 ## Las Beatas (*Pueblo*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Santa Lugia (*Ciudad*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Centro (*Ciudad*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Plaza tauros (*Pueblo*)
-  *Curar
-  *Comprar
+  1 Curar
+  2 Comprar
      -Mercadona
 ## Pablo VI (*Ciudad*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío??
 ## Nueva Albero (*Ciudad*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Rabesa (*Ciudad*)
-  *Curar
+  1 Curar
      -Ambulatorio
-  *Comprar
+  2 Comprar
      -Desavío
 ## Monroy (*Pueblo*)
-  *Curar
+  1 Curar
      -Ambulatorio
-  *Comprar
+  2 Comprar
      -Desavío
 ## Paraíso (*Pueblo*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Silos (*Ciudad*)
-  *Curar
+  1 Curar
      -Farmacia
-  *Comprar
+  2 Comprar
      -Desavío
 ## Mina (*Pueblo*)
-  *Curar
+  1 Curar
      -Centro privado
-  *Comprar
+  2 Comprar
      -Desavío
 ## Castillo (Alto Mando!!)
-  *Curar
+  1 Curar
      -NPC
-  *Comprar
+  2 Comprar
      -NPC
