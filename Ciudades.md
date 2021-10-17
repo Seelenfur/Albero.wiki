@@ -1,16 +1,16 @@
 # Lista de Ciudades
 * [**Campo Alegre**](https://github.com/Seelenfur/Albero/wiki/Ciudades#campo-alegre-1) P
-* [**Las Beatas**]()
+* [**Las Beatas**]() P
 * [**Santa Lugia**]() C
 * [**Centro**]() C
 * [**Plaza tauros**]() P
-* [**Pablo VI**]()
-* [**Nueva Alcalá**]()
+* [**Pablo VI**]() C
+* [**Nueva Alcalá**]() C
 * [**Rabesa**]() C
-* [**Monroy**]()
+* [**Monroy**]() P
 * [**Paraiso**]() P
 * [**Silos**]() C
-* [**Mina**]()
+* [**Mina**]() P
 * [**Castillo**]() ALTO MANDO
 
 ## Campo Alegre
