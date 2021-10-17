@@ -15,63 +15,63 @@
 
 ## Campo Alegre (*Pueblo*)
   * Curar
-     -Laboratorio del profesor
+    -Laboratorio del profesor
 ## Las Beatas (*Pueblo*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Santa Lugia (*Ciudad*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Centro (*Ciudad*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Plaza tauros (*Pueblo*)
-  1 Curar
-  2 Comprar
-     -Mercadona
+  * Curar
+  * Comprar
+    -Mercadona
 ## Pablo VI (*Ciudad*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío??
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío??
 ## Nueva Albero (*Ciudad*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Rabesa (*Ciudad*)
-  1 Curar
-     -Ambulatorio
-  2 Comprar
-     -Desavío
+  * Curar
+    -Ambulatorio
+  * Comprar
+    -Desavío
 ## Monroy (*Pueblo*)
-  1 Curar
-     -Ambulatorio
-  2 Comprar
-     -Desavío
+  * Curar
+    -Ambulatorio
+  * Comprar
+    -Desavío
 ## Paraíso (*Pueblo*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Silos (*Ciudad*)
-  1 Curar
-     -Farmacia
-  2 Comprar
-     -Desavío
+  * Curar
+    -Farmacia
+  * Comprar
+    -Desavío
 ## Mina (*Pueblo*)
-  1 Curar
-     -Centro privado
-  2 Comprar
-     -Desavío
+  * Curar
+    -Centro privado
+  * Comprar
+    -Desavío
 ## Castillo (Alto Mando!!)
-  1 Curar
-     -NPC
-  2 Comprar
-     -NPC
+  * Curar
+    -NPC
+  * Comprar
+    -NPC
