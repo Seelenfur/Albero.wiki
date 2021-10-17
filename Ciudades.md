@@ -14,19 +14,38 @@
 * [**Castillo**](https://github.com/Seelenfur/Albero/wiki/Ciudades#castillo) ALTO MANDO
 
 ## Campo Alegre (*Pueblo*)
-
+   * Tu casa
+   * Casa del profesor 
+     **Conseguir inicial
+     **Curar
+   * Obras del Team R
 ## Las Beatas (*Pueblo*)
+   * Desavío
+   * Farmacia
+   * Gimnasio
 
 ## Santa Lugia (*Ciudad*)
+   * Desavío
+   * Farmacia
+   * Gimnasio
 
 ## Centro (*Ciudad*)
+   * Desavío
+   * Farmacia
+   * Gimnasio
 
-## Plaza tauros (*Ciudad*)
+## Plaza tauros (*Pueblo*)
+   * Mercadona
+
 
 ## Pablo VI (*Ciudad*)
-
+   * Desavío
+   * Farmacia
+   * Gimnasio
 ## Nueva Albero (*Ciudad*)
-
+   * Desavío
+   * Farmacia
+   * Gimnasio
 ## Rabesa (*Ciudad*)
 
 ## Monroy (*Pueblo*)
