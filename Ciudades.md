@@ -22,21 +22,21 @@
     * Farmacia
   * Comprar
     * Desavío
-  * 8vo Gimnasio
+  * [8vo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios) 
   * Duro Galván
 ## Santa Lugia (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
-  * 1er Gimnasio
+  * [1er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Campo de Futbol CD Albero
 ## Centro (*Ciudad*)
   * Curar
     * Farmacia
   * Comprar
     * Desavío
-  * 2do Gimnasio
+  * [2do Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Casa de la Cultura
 ## Plaza tauros (*Pueblo*)
   * Curar
@@ -47,7 +47,7 @@
     * Farmacia
   * Comprar
     * Desavío??
-  * 3er Gimnasio
+  * [3er Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Polideportivo
   * San Mateo
   * Abesami
@@ -56,14 +56,14 @@
     * Farmacia
   * Comprar
     * Desavío
-  * 4to Gimnasio
+  * [4to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Sede Grupo Rancio
 ## Rabesa (*Ciudad*)
   * Curar
     * Ambulatorio
   * Comprar
     * Desavío
-  * 5to Gimnasio
+  * [5to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
 ## Monroy (*Pueblo*)
   * Curar
     * Ambulatorio
@@ -80,7 +80,7 @@
     * Farmacia
   * Comprar
     * Desavío
-  * 6to Gimnasio
+  * [6to Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Casa Rival
   * Autobús Erosky
 ## Mina (*Pueblo*)
@@ -88,7 +88,7 @@
     * Centro privado
   * Comprar
     * Desavío
-  * 7mo Gimnasio
+  * [7mo Gimnasio](https://github.com/Seelenfur/Albero/wiki/Gimnasios)
   * Gutierrez de Alba
   * Ayuntamiento
 ## Castillo (Alto Mando!!)
