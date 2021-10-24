@@ -2,6 +2,7 @@
    * Tipo
      * Hada
    * Lider
+     * Seelenfur (Nieta del antiguo lider Ángel y Hermana Mayor de la Borriquita(Gym)
    * Equipo
    * Revancha
 ## Gimnasio Centro
@@ -33,6 +34,7 @@
    * Tipo
      * Fantasma
    * Lider
+     * MayDoubt
    * Equipo
    * Revancha
 ## Gimnasio La Mina
